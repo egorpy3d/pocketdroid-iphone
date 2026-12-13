@@ -23,13 +23,13 @@ async function updateInstallLink() {
     return;
   }
   if (manifest.protocol !== "https:" || manifest.username || manifest.password
-      || !/^\/mobile\/[a-f0-9]{64}\/manifest\.plist$/.test(manifest.pathname)
+      || !/^\/mobile\/[a-f0-9]{64}\/manifest(?:-v2)?\.plist$/.test(manifest.pathname)
       || ![deliveryOrigin, previousOrigin].includes(manifest.origin) || manifest.search || manifest.hash) {
     note.textContent = "Эта ссылка не ведёт к сборке PocketDroid.";
     return;
   }
 
-  manifest = new URL(manifest.pathname, deliveryOrigin);
+  manifest = new URL(manifest.pathname.replace(/manifest\.plist$/, "manifest-v2.plist"), deliveryOrigin);
   const request = new AbortController();
   pending = request;
   note.textContent = "Проверяю, доступна ли сборка…";
