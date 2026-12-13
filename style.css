@@ -12,3 +12,5 @@ p{font-size:17px;line-height:1.5;color:#dcf2e2;margin:0}
 .note{margin-top:21px;padding-top:16px;border-top:1px solid #caffd436;font-size:15px;color:#c1d9cb}
 
 .install[aria-disabled="true"]{color:#b9d5c0;background:#284838;cursor:default}
+.retry{min-height:44px;margin-top:2px;padding:0;border:0;background:transparent;color:#c6faac;font:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.retry:focus-visible{outline:2px solid #c6faac;outline-offset:4px}
