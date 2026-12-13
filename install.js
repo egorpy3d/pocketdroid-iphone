@@ -23,13 +23,13 @@ async function updateInstallLink() {
     return;
   }
   if (manifest.protocol !== "https:" || manifest.username || manifest.password
-      || !/^\/mobile\/[a-f0-9]{64}\/manifest(?:-v[23])?\.plist$/.test(manifest.pathname)
+      || !/^\/mobile\/[a-f0-9]{64}\/manifest(?:-v[234])?\.plist$/.test(manifest.pathname)
       || ![deliveryOrigin, previousOrigin].includes(manifest.origin) || manifest.search || manifest.hash) {
     note.textContent = "Эта ссылка не ведёт к сборке PocketDroid.";
     return;
   }
 
-  manifest = new URL(manifest.pathname.replace(/manifest(?:-v[23])?\.plist$/, "manifest-v3.plist"), deliveryOrigin);
+  manifest = new URL(manifest.pathname.replace(/manifest(?:-v[234])?\.plist$/, "manifest-v4.plist"), deliveryOrigin);
   const request = new AbortController();
   pending = request;
   note.textContent = "Проверяю, доступна ли сборка…";
@@ -49,7 +49,7 @@ async function updateInstallLink() {
   if (pending !== request) return;
   install.href = "itms-services://?" + new URLSearchParams({ action: "download-manifest", url: manifest.href });
   install.removeAttribute("aria-disabled");
-  note.textContent = "Нажми кнопку в Safari на своём iPhone и подтверди установку. После загрузки PocketDroid появится на экране «Домой».";
+  note.textContent = "Нажми кнопку в Safari на своём iPhone. Если Andarium уже установлен, подтверди обновление поверх него.";
 }
 
 updateInstallLink();
