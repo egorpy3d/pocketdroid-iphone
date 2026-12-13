@@ -14,3 +14,13 @@ p{font-size:17px;line-height:1.5;color:#dcf2e2;margin:0}
 .install[aria-disabled="true"]{color:#b9d5c0;background:#284838;cursor:default}
 .retry{min-height:44px;margin-top:2px;padding:0;border:0;background:transparent;color:#c6faac;font:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .retry:focus-visible{outline:2px solid #c6faac;outline-offset:4px}
+
+.setup{margin-top:27px;padding-top:18px;border-top:1px solid #caffd436}
+.setup h2{margin:0 0 8px;font-size:17px;line-height:1.35;letter-spacing:-.015em}
+.setup-guide + .setup-guide{margin-top:4px}
+.setup-guide summary{min-height:44px;padding:11px 0;color:#c6faac;font-size:16px;font-weight:660;line-height:1.4;cursor:pointer}
+.setup-guide summary:focus-visible{outline:2px solid #c6faac;outline-offset:3px;border-radius:3px}
+.setup-guide ol{margin:1px 0 10px;padding-inline-start:24px;font-size:15px;line-height:1.45;color:#dcf2e2}
+.setup-guide li{padding-inline-start:3px}
+.setup-guide li + li{margin-top:8px}
+.setup-guide p{padding-inline-start:24px;font-size:14px;color:#c1d9cb}

@@ -9,7 +9,7 @@
 <meta name="previous-delivery-origin" content="https://soft-brunette-eggs-predicted.trycloudflare.com">
 <title>Установка PocketDroid</title>
 <link rel="icon" href="./mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./style.css?v=3">
+<link rel="stylesheet" href="./style.css?v=4">
 <script type="module" src="./install.js?v=5"></script>
 </head>
 <body>
@@ -21,6 +21,26 @@
   <p class="details">iOS 27 или новее</p>
   <p class="note" id="install-note" role="status">Открой персональную ссылку на установку в Safari на зарегистрированном iPhone.</p>
   <button class="retry" id="install-retry" type="button" hidden>Проверить ещё раз</button>
+  <section class="setup" aria-labelledby="setup-title">
+    <h2 id="setup-title">После установки</h2>
+    <details class="setup-guide" open>
+      <summary>Значок на экране «Домой» iPhone</summary>
+      <ol>
+        <li>Запусти Android в Andarium и установи нужное приложение.</li>
+        <li>В Andarium нажми боковую полоску, затем шестерёнку. Открой <strong>Apps → Add to Home Screen</strong> и выбери приложение.</li>
+        <li>Нажми кнопку <strong>Shortcuts</strong>. В «Командах» зажми плитку приложения, выбери <strong>На экран «Домой»</strong> и подтверди.</li>
+      </ol>
+      <p>iOS просит подтвердить каждый значок. Он открывает выбранное приложение и запускает Android, если тот остановлен.</p>
+    </details>
+    <details class="setup-guide">
+      <summary>Если Android тормозит</summary>
+      <ol>
+        <li>Выключи Android через его меню питания, чтобы вернуться на главный экран Andarium.</li>
+        <li>Открой <strong>Virtual machine → CPU and memory → Edit</strong>. Для iPhone с 8 ГБ начни с <strong>3 ГБ и 3 vCPU</strong>.</li>
+        <li>Поставь <strong>Resolution → Change → Fastest</strong> и выключи <strong>120 Hz</strong> в разделе <strong>Performance</strong>. Запусти Android снова.</li>
+      </ol>
+    </details>
+  </section>
 </main>
 </body>
 </html>
